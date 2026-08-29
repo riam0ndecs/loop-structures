@@ -15,3 +15,6 @@ Exploring loop structures in Python — from the fundamentals of while and for t
 * Number manipulation
 * Input validation
 * Sequence generation
+
+# Goal
+Build the foundation needed to approach more advanced algorithms with confidence: recognizing patterns, breaking problems into steps, and writing code that is both correct and readable.
